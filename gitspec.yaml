@@ -1,0 +1,11 @@
+# GitSpec site configuration: docs/ is served as the public GeoGhost pages.
+version: 1
+
+site:
+  title: GeoGhost
+
+spaces:
+  - key: geoghost-docs
+    title: GeoGhost
+    path: /
+    directory: ./docs
