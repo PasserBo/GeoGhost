@@ -5,7 +5,7 @@ title: Privacy Policy
 
 # GeoGhost Privacy Policy
 
-_Last updated: December 9, 2026_
+_Last updated: December 10, 2026_
 
 GeoGhost is a personal field guide for the stickers, graffiti and murals you find on the street. It is built so that your photos and your whereabouts stay with you.
 
@@ -62,7 +62,7 @@ To learn where new users get stuck and which features are used, GeoGhost counts 
 
 What is sent:
 
-- **what happened**, from a short fixed list: the app was opened, the capture screen was opened or closed, a photo reached the cutout editor, a cutout was confirmed, a piece was saved, a piece joined a series, a share card was exported and where it went, a piece's cutout was copied or dragged into another app, a publish attempt ended, the world map was opened, a piece was opened on the world map, one of the main pages (collection, series, maps, a piece's page) was viewed, the camera or location permission was answered, an announcement from the developer was shown, closed or its button tapped (which announcement, and what the button does);
+- **what happened**, from a short fixed list: the app was opened, the capture screen was opened or closed, a photo reached the cutout editor, a cutout was confirmed, a piece was saved, a piece joined a series, a share card was exported and where it went, a piece's cutout was copied or dragged into another app, a publish attempt ended, the world map was opened, a piece was opened on the world map, one of the main pages (collection, series, maps, a piece's page) was viewed, the camera or location permission was answered, an announcement from the developer was shown, closed or its button tapped (which announcement, and what the button does), the feature guide was opened (from where, and on which page);
 - **a few plain details of it**, such as the kind of piece, whether the cutout was used as suggested or adjusted, whether the piece has a location (yes or no — never where) and whether it was found outside the country in your region setting (yes or no — never which country or where), where a share card went (one of a few kinds of app, such as photos or messages), and how many pieces are in the collection;
 - the app version, iOS version, the app's language and your region setting;
 - how many times the app has been opened on this phone, how many days ago it was installed, and whether this is the first time it was opened today.
